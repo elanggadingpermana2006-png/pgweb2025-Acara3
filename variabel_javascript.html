@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Javascript</title>
+</head>
+<body>
+
+    <h4 id="hasil_penjumlahan"></h4>
+    <h4 id="hasil_pengurangan"></h4>
+    <h4 id="hasil_perkalian"></h4>
+    <h4 id="hasil_pembagian"></h4>
+    
+    <script>
+        //variabel string
+        var nama = "Elang Gading Permana";
+
+        //variabel number
+        var umur = 19;
+
+        //variabel boolean
+        var jomblo = !true;
+
+        //variabel array
+        var buah = ["mangga", "kelengkeng", "pisang"];
+
+        var urutan_angka = [1, 2, 3, 4, 5];
+
+        console.log(
+            "Nama: "+ nama +
+            " , Umur: "+ umur +
+            " , Jomblo: "+ jomblo +
+            " , Buah: "+ buah[1]
+        );
+        //console.log(umur);
+
+
+        //aritmatika + - * /
+        var a = 100;
+        var b = 123;
+
+        //penjumlahan
+        var jumlah = a + b;
+        var hasiljumlah = "jumlah dari " + a + " dan " + b + " adalah "+ jumlah;
+        console.log(hasiljumlah);
+        //menampilkan hasil penjumlahan ke dalam web
+        document.getElementById("hasil_penjumlahan").innerHTML = hasiljumlah;
+
+        //pengurangan
+        var kurang = b - a;
+        var hasilkurang = "hasil dari "+ b +" dikurangi dengan "+ a + " adalah "+ kurang;
+        console.log(hasilkurang);
+        //menampilkan hasil pengurangan ke dalam web
+        document.getElementById("hasil_pengurangan").innerHTML = hasilkurang;
+        
+        //perkalian
+        var kali = a * b;
+        var hasilkali = "hasil perkalian dari "+ a +" dan "+ b + " adalah "+ kali;
+        console.log(hasilkali);
+        //menampilkan hasil perkalian ke dalam web
+        document.getElementById("hasil_perkalian").innerHTML = hasilkali;
+        
+        //pembagian
+        var bagi = a / b;
+        var hasilbagi = "hasil bagi dari "+ a +" / "+ b + " adalah "+ bagi;
+        console.log(hasilbagi);
+        //menampilkan hasil pembagian ke dalam web
+        document.getElementById("hasil_pembagian").innerHTML = hasilbagi;
+
+    </script>
+</body>
+</html>
